@@ -1,0 +1,27 @@
+# Dependências e Builds (Geral / Node / Python / Java)
+# ==============================================================================
+# Node.js / JavaScript
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+*.egg-info/
+.streamlit
+
+# Java / C#
+*.class
+*.jar
+target/
+bin/
+obj/
